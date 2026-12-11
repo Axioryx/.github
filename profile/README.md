@@ -1,4 +1,4 @@
-# Axioryx
+# Axioryx Labs
 
 **Intelligence for the adversarial world.**
 
