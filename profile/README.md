@@ -2,27 +2,43 @@
 
 **Intelligence for the adversarial world.**
 
-Axioryx is an independent AI research lab working at the intersection of artificial intelligence and cybersecurity.
+Axioryx is an independent research laboratory exploring the intersection of artificial intelligence, cybersecurity and emerging technologies.
 
-We develop specialised language models, machine learning systems and autonomous agents for threat hunters, malware analysts, reverse engineers and security researchers.
+We build specialised models, autonomous agents, intelligent tools and experimental systems. Our work is driven by technical curiosity, unconventional ideas and practical research.
 
-Our goal is to bridge the gap between modern AI capabilities and real-world cybersecurity research, building systems that understand technical complexity, actively investigate threats and make security research more effective.
+## Research interests
 
-## Research
+- Artificial intelligence and specialised language models
+- Malware analysis and reverse engineering
+- Autonomous threat hunting and threat intelligence
+- AI-assisted vulnerability research
+- Machine learning and anomaly detection
+- Agentic systems and expert methodology transfer
+- Intelligent hardware and wearable computing
+- Human–AI interaction and experimental computing
 
-Our research focuses on:
+Our research is not confined to a particular technology, architecture or discipline.
 
-- **Security Language Models:** Domain-specific post-training, technical reasoning and reducing unnecessary refusals in legitimate cybersecurity research.
-- **Autonomous Threat Hunting:** Proactive threat discovery, adversary infrastructure intelligence, open-directory research and campaign analysis using public intelligence and authorised sources.
-- **Malware Intelligence:** Automated malware triage, behavioural analysis, configuration extraction and infection-chain reconstruction.
-- **Binary Intelligence:** AI-assisted reverse engineering, assembly comprehension, decompilation and program analysis.
-- **Anomaly Detection:** Machine learning models for identifying anomalous behaviour across endpoint, network and cloud telemetry.
-- **Detection Engineering:** Intelligent detection generation, behavioural reasoning and automated validation.
+## Projects
 
-## Veyra
+### [Veyra](https://github.com/Axioryx/veyra)
 
-Veyra is our first specialised language model under development, designed for proactive threat hunting, malware analysis and adversarial intelligence research.
+*Beyond decompilation. Towards program understanding.*
 
-Unlike general-purpose language models, Veyra aims to be purpose-trained for the technical demands of real-world security investigations, combining domain-specific reasoning, investigative autonomy, tool integration and verification-driven learning.
+Veyra is a specialised, local-first language model under development for semantic program understanding and evidence-grounded malware behaviour reconstruction.
 
-Our objective is to develop a technically capable,
+The project investigates whether specialised AI models can reliably understand unfamiliar compiled software, reason across functions and reconstruct behaviour from incomplete or contradictory technical evidence.
+
+**Status:** Research and development. The workbench and benchmark pilot are available; trained model weights have not yet been released.
+
+## Philosophy
+
+Follow interesting problems. Question conventional approaches. Experiment with unconventional ideas.
+
+We value technical depth, independent thinking, open research and reproducible results.
+
+We build, investigate and share what we learn.
+
+---
+
+[Website](https://axioryx.github.io/) · [Research](https://axioryx.github.io/research/) · [Projects](https://axioryx.github.io/projects/)
