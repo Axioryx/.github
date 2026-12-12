@@ -2,7 +2,7 @@
 
 **Intelligence for the adversarial world.**
 
-Axioryx is an independent research laboratory exploring the intersection of artificial intelligence, cybersecurity and emerging technologies.
+Axioryx Labs is an independent research laboratory exploring the intersection of artificial intelligence, cybersecurity and emerging technologies.
 
 We build specialised models, autonomous agents, intelligent tools and experimental systems. Our work is driven by technical curiosity, unconventional ideas and practical research.
 
@@ -21,7 +21,7 @@ Our research is not confined to a particular technology, architecture or discipl
 
 ## Projects
 
-### [Veyra](https://github.com/Axioryx/veyra)
+### [Veyra](https://github.com/AxioryxLabs/veyra)
 
 *Beyond decompilation. Towards program understanding.*
 
@@ -41,4 +41,4 @@ We build, investigate and share what we learn.
 
 ---
 
-[Website](https://axioryx.github.io/) · [Research](https://axioryx.github.io/research/) · [Projects](https://axioryx.github.io/projects/)
+[Website](https://axioryxlabs.github.io/) · [Research](https://axioryxlabs.github.io/research/) · [Projects](https://axioryxlabs.github.io/projects/) · [X](https://x.com/AxioryxLabs)
